@@ -3,3 +3,8 @@ __pycache__/
 uploads/
 downloads/
 *.pyc
+# Arquivos de dados e scripts locais
+*.pdf
+*.csv
+debug_pdf.py
+processar_pdf.py
